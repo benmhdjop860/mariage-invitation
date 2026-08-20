@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Invitation au Mariage Musulman de Fama Seck & Ousmane Mane - Thème Blanc & Doré. Découvrez notre union, nos symboles et les détails de notre grand jour.">
+    <title>Fama Seck & Ousmane Mane • Blanc & Doré</title>
+
+    <!-- Google Fonts for High-End Calligraphy & Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BACKGROUND ROTATING ISLAMIC MANDALA STARS -->
+    <div class="bg-islamic-mandala mandala-1" aria-hidden="true">
+        <svg width="400" height="400" viewBox="0 0 100 100" fill="none">
+            <rect x="25" y="25" width="50" height="50" rx="2" stroke="url(#mandalaGold)" stroke-width="1" fill="none"/>
+            <rect x="25" y="25" width="50" height="50" rx="2" transform="rotate(45 50 50)" stroke="url(#mandalaGold)" stroke-width="1" fill="none"/>
+            <circle cx="50" cy="50" r="30" stroke="url(#mandalaGold)" stroke-width="0.8" stroke-dasharray="2 2" fill="none"/>
+            <circle cx="50" cy="50" r="18" stroke="url(#mandalaGold)" stroke-width="0.8" fill="none"/>
+            <circle cx="50" cy="50" r="6" fill="url(#mandalaGold)"/>
+            <defs>
+                <linearGradient id="mandalaGold" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.35"/>
+                    <stop offset="100%" stop-color="#AA771C" stop-opacity="0.1"/>
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+
+    <div class="bg-islamic-mandala mandala-2" aria-hidden="true">
+        <svg width="500" height="500" viewBox="0 0 100 100" fill="none">
+            <rect x="25" y="25" width="50" height="50" rx="2" stroke="url(#mandalaGold2)" stroke-width="0.8" fill="none"/>
+            <rect x="25" y="25" width="50" height="50" rx="2" transform="rotate(45 50 50)" stroke="url(#mandalaGold2)" stroke-width="0.8" fill="none"/>
+            <circle cx="50" cy="50" r="32" stroke="url(#mandalaGold2)" stroke-width="0.8" fill="none"/>
+            <defs>
+                <linearGradient id="mandalaGold2" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.25"/>
+                    <stop offset="100%" stop-color="#F7E79B" stop-opacity="0.05"/>
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+
+    <!-- AUDIO BACKSTAGE & FLOATING MUSIC TOGGLE -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="audio/music.mp3" type="audio/mpeg">
+    </audio>
+    <button id="music-toggle" class="music-toggle-btn" aria-label="Activer ou désactiver la musique d'ambiance">
+        <span class="music-icon">♪</span>
+        <span class="music-waves" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+
+    <!-- MINIMALIST NAVIGATION INDICATORS -->
+    <nav class="side-nav" aria-label="Navigation des sections">
+        <a href="#hero" class="nav-dot active" aria-label="Accueil">
+            <span class="dot-tooltip">Accueil</span>
+        </a>
+        <a href="#benediction" class="nav-dot" aria-label="Bénédiction">
+            <span class="dot-tooltip">Bénédiction</span>
+        </a>
+        <a href="#les-maries" class="nav-dot" aria-label="Les Mariés">
+            <span class="dot-tooltip">Les Mariés</span>
+        </a>
+        <a href="#grand-jour" class="nav-dot" aria-label="Le grand jour">
+            <span class="dot-tooltip">Le grand jour</span>
+        </a>
+        <a href="#compte-a-rebours" class="nav-dot" aria-label="Compte à rebours">
+            <span class="dot-tooltip">Compte à rebours</span>
+        </a>
+        <a href="#symboles" class="nav-dot" aria-label="Nos Symboles">
+            <span class="dot-tooltip">Symboles</span>
+        </a>
+        <a href="#notre-histoire" class="nav-dot" aria-label="Notre histoire">
+            <span class="dot-tooltip">Notre histoire</span>
+        </a>
+        <a href="#programme" class="nav-dot" aria-label="Le programme">
+            <span class="dot-tooltip">Le programme</span>
+        </a>
+        <a href="#lieu" class="nav-dot" aria-label="Le lieu">
+            <span class="dot-tooltip">Le lieu</span>
+        </a>
+    </nav>
+
+    <!-- 1. INTRO SCREEN: THE 3D LUXURY WHITE & GOLD DOOR WITH FLORAL ANIMATIONS -->
+    <div id="door-screen" class="door-screen" role="dialog" aria-modal="true" aria-label="Écran de bienvenue cinématique Blanc, Or & Fleurs">
+        <canvas id="door-particles-canvas" class="particles-canvas"></canvas>
+        
+        <div class="door-ambient-glow"></div>
+        <div class="door-light-beams" aria-hidden="true"></div>
+        <div class="door-mist"></div>
+
+        <!-- BOTANICAL CORNER FLORAL SPRAYS -->
+        <div class="door-floral-corner top-left floating-flower-sway" aria-hidden="true">
+            <svg width="180" height="180" viewBox="0 0 200 200" fill="none">
+                <path d="M10,10 Q60,20 90,70 T150,140" stroke="url(#goldLeafGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <path d="M10,10 Q20,60 70,90 T140,150" stroke="url(#goldLeafGrad)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                <g transform="translate(60, 45)">
+                    <circle cx="0" cy="0" r="18" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.2"/>
+                    <circle cx="0" cy="0" r="12" fill="#FFFDF8" stroke="#E6C875" stroke-width="1"/>
+                    <circle cx="0" cy="0" r="6" fill="#F7E79B"/>
+                </g>
+                <g transform="translate(110, 95)">
+                    <circle cx="0" cy="0" r="22" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.5"/>
+                    <circle cx="0" cy="0" r="14" fill="#FFFDF8" stroke="#E6C875" stroke-width="1.2"/>
+                    <circle cx="0" cy="0" r="7" fill="#F7E79B"/>
+                </g>
+                <path d="M35,25 Q50,10 55,30 Q40,40 35,25 Z" fill="url(#goldLeafGrad)"/>
+                <path d="M75,80 Q95,70 95,90 Q80,100 75,80 Z" fill="url(#goldLeafGrad)"/>
+            </svg>
+        </div>
+
+        <div class="door-floral-corner top-right floating-flower-sway-reverse" aria-hidden="true">
+            <svg width="180" height="180" viewBox="0 0 200 200" fill="none">
+                <path d="M190,10 Q140,20 110,70 T50,140" stroke="url(#goldLeafGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <path d="M190,10 Q180,60 130,90 T60,150" stroke="url(#goldLeafGrad)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                <g transform="translate(140, 45)">
+                    <circle cx="0" cy="0" r="18" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.2"/>
+                    <circle cx="0" cy="0" r="12" fill="#FFFDF8" stroke="#E6C875" stroke-width="1"/>
+                    <circle cx="0" cy="0" r="6" fill="#F7E79B"/>
+                </g>
+                <g transform="translate(90, 95)">
+                    <circle cx="0" cy="0" r="22" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.5"/>
+                    <circle cx="0" cy="0" r="14" fill="#FFFDF8" stroke="#E6C875" stroke-width="1.2"/>
+                    <circle cx="0" cy="0" r="7" fill="#F7E79B"/>
+                </g>
+                <path d="M165,25 Q150,10 145,30 Q160,40 165,25 Z" fill="url(#goldLeafGrad)"/>
+                <path d="M125,80 Q105,70 105,90 Q120,100 125,80 Z" fill="url(#goldLeafGrad)"/>
+            </svg>
+        </div>
+
+        <div class="door-floral-corner bottom-left floating-flower-sway-reverse" aria-hidden="true">
+            <svg width="150" height="150" viewBox="0 0 200 200" fill="none">
+                <path d="M10,190 Q60,180 90,130 T150,60" stroke="url(#goldLeafGrad)" stroke-width="2" fill="none"/>
+                <g transform="translate(70, 140)">
+                    <circle cx="0" cy="0" r="20" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.3"/>
+                    <circle cx="0" cy="0" r="12" fill="#FFFDF8" stroke="#E6C875" stroke-width="1"/>
+                    <circle cx="0" cy="0" r="6" fill="#F7E79B"/>
+                </g>
+            </svg>
+        </div>
+
+        <div class="door-floral-corner bottom-right floating-flower-sway" aria-hidden="true">
+            <svg width="150" height="150" viewBox="0 0 200 200" fill="none">
+                <path d="M190,190 Q140,180 110,130 T50,60" stroke="url(#goldLeafGrad)" stroke-width="2" fill="none"/>
+                <g transform="translate(130, 140)">
+                    <circle cx="0" cy="0" r="20" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.3"/>
+                    <circle cx="0" cy="0" r="12" fill="#FFFDF8" stroke="#E6C875" stroke-width="1"/>
+                    <circle cx="0" cy="0" r="6" fill="#F7E79B"/>
+                </g>
+            </svg>
+        </div>
+
+        <!-- SVG GRADIENTS REUSED FOR FLORAL ELEMENTS -->
+        <svg width="0" height="0" style="position:absolute; visibility:hidden;">
+            <defs>
+                <linearGradient id="goldLeafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFE885"/>
+                    <stop offset="50%" stop-color="#D4AF37"/>
+                    <stop offset="100%" stop-color="#996E00"/>
+                </linearGradient>
+                <radialGradient id="whiteRoseGrad" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="70%" stop-color="#FFFDF5"/>
+                    <stop offset="100%" stop-color="#F5EACB"/>
+                </radialGradient>
+            </defs>
+        </svg>
+
+        <div class="door-content-overlay">
+            <div class="royal-imperial-crown pulse-flower-center" aria-hidden="true">
+                <svg width="70" height="45" viewBox="0 0 100 65" fill="none">
+                    <path d="M10,50 L25,20 L50,38 L75,20 L90,50 Z" fill="url(#goldLeafGrad)" stroke="#D4AF37" stroke-width="1.5"/>
+                    <circle cx="10" cy="50" r="4" fill="#FFFFFF" stroke="#D4AF37"/>
+                    <circle cx="25" cy="20" r="5" fill="#FFFFFF" stroke="#D4AF37"/>
+                    <circle cx="50" cy="12" r="7" fill="#F7E79B" stroke="#D4AF37"/>
+                    <circle cx="75" cy="20" r="5" fill="#FFFFFF" stroke="#D4AF37"/>
+                    <circle cx="90" cy="50" r="4" fill="#FFFFFF" stroke="#D4AF37"/>
+                    <rect x="10" y="50" width="80" height="8" rx="2" fill="url(#goldLeafGrad)" stroke="#D4AF37"/>
+                </svg>
+            </div>
+            <p class="bismillah-intro gold-shimmer-text" lang="ar" dir="rtl">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+            <p class="door-subheading">Une invitation royale &amp; particulière...</p>
+            <h1 class="door-couple-names">
+                <span class="floral-sparkle-icon" aria-hidden="true">👑</span>
+                <span class="groom-name">Fama Seck</span>
+                <span class="ampersand">&amp;</span>
+                <span class="bride-name">Ousmane Mane</span>
+                <span class="floral-sparkle-icon" aria-hidden="true">👑</span>
+            </h1>
+            <p class="door-invitation-phrase">Nous vous invitons à partager notre bonheur royal</p>
+        </div>
+
+        <!-- GRAND FLORAL ARCH OVER THE DOOR -->
+        <div class="door-floral-arch-wrapper" aria-hidden="true">
+            <svg class="door-floral-arch-svg" viewBox="0 0 600 200" fill="none">
+                <path d="M 30,200 C 120,40 480,40 570,200" stroke="url(#goldLeafGrad)" stroke-width="4" fill="none"/>
+                <path d="M 50,200 C 140,60 460,60 550,200" stroke="url(#goldLeafGrad)" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+                
+                <g transform="translate(300, 48)" class="pulse-flower-center">
+                    <circle cx="0" cy="0" r="28" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="2"/>
+                    <circle cx="0" cy="0" r="18" fill="#FFFDF8" stroke="#E6C875" stroke-width="1.5"/>
+                    <circle cx="0" cy="0" r="9" fill="#F7E79B"/>
+                </g>
+
+                <g transform="translate(180, 80)">
+                    <circle cx="0" cy="0" r="20" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.5"/>
+                    <circle cx="0" cy="0" r="12" fill="#FFFDF8" stroke="#E6C875"/>
+                    <circle cx="0" cy="0" r="6" fill="#F7E79B"/>
+                </g>
+                <g transform="translate(100, 135)">
+                    <circle cx="0" cy="0" r="17" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.2"/>
+                    <circle cx="0" cy="0" r="10" fill="#FFFDF8"/>
+                </g>
+
+                <g transform="translate(420, 80)">
+                    <circle cx="0" cy="0" r="20" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.5"/>
+                    <circle cx="0" cy="0" r="12" fill="#FFFDF8" stroke="#E6C875"/>
+                    <circle cx="0" cy="0" r="6" fill="#F7E79B"/>
+                </g>
+                <g transform="translate(500, 135)">
+                    <circle cx="0" cy="0" r="17" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1.2"/>
+                    <circle cx="0" cy="0" r="10" fill="#FFFDF8"/>
+                </g>
+            </svg>
+        </div>
+
+        <!-- 3D WHITE MARBLE & GOLD DOOR SCENE WITH MAGNETIC TILT -->
+        <div class="door-perspective-wrapper" id="door-trigger" tabindex="0" role="button" aria-label="Cliquez ou touchez pour ouvrir les portes et découvrir l'invitation">
+            <div class="door-backlight"></div>
+            
+            <div class="door-3d-container" id="door-3d-container">
+                <!-- LEFT DOOR PANEL (WHITE MARBLE & GOLD) -->
+                <div class="door-panel door-left">
+                    <div class="door-gold-shine"></div>
+                    <div class="door-texture"></div>
+                    <div class="door-molding outer-molding"></div>
+                    <div class="door-molding inner-molding"></div>
+                    
+                    <!-- GOLDEN ROYAL MEDALLION WITH MONOGRAM -->
+                    <div class="door-gold-medallion left-medallion">
+                        <div class="medallion-floral-halo" aria-hidden="true">🌸</div>
+                        <svg width="60" height="60" viewBox="0 0 100 100" fill="none">
+                            <rect x="25" y="25" width="50" height="50" rx="2" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                            <rect x="25" y="25" width="50" height="50" rx="2" transform="rotate(45 50 50)" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                            <circle cx="50" cy="50" r="14" fill="#D4AF37"/>
+                            <text x="50" y="55" font-family="Cormorant Garamond, serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">F</text>
+                        </svg>
+                    </div>
+
+                    <div class="door-handle-assembly left-handle">
+                        <div class="handle-plate"></div>
+                        <div class="handle-knob"></div>
+                    </div>
+                </div>
+
+                <!-- RIGHT DOOR PANEL (WHITE MARBLE & GOLD) -->
+                <div class="door-panel door-right">
+                    <div class="door-gold-shine"></div>
+                    <div class="door-texture"></div>
+                    <div class="door-molding outer-molding"></div>
+                    <div class="door-molding inner-molding"></div>
+
+                    <!-- GOLDEN ROYAL MEDALLION WITH MONOGRAM -->
+                    <div class="door-gold-medallion right-medallion">
+                        <div class="medallion-floral-halo" aria-hidden="true">🌸</div>
+                        <svg width="60" height="60" viewBox="0 0 100 100" fill="none">
+                            <rect x="25" y="25" width="50" height="50" rx="2" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                            <rect x="25" y="25" width="50" height="50" rx="2" transform="rotate(45 50 50)" stroke="#D4AF37" stroke-width="2" fill="none"/>
+                            <circle cx="50" cy="50" r="14" fill="#D4AF37"/>
+                            <text x="50" y="55" font-family="Cormorant Garamond, serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">O</text>
+                        </svg>
+                    </div>
+
+                    <div class="door-handle-assembly right-handle">
+                        <div class="handle-plate"></div>
+                        <div class="handle-knob"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="door-cta-hint">
+            <span class="cta-floating-petal left" aria-hidden="true">🌸</span>
+            <div class="cta-pulse-icon">
+                <div class="cta-ripple-ring"></div>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 5v14M5 12l7 7 7-7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <span>Touchez la porte pour l'ouvrir</span>
+            <span class="cta-floating-petal right" aria-hidden="true">🌸</span>
+        </div>
+    </div>
+
+    <!-- MAIN INVITATION CONTENT (REVEALED AFTER DOOR OPENS) -->
+    <main id="main-content" class="main-content hidden-initially">
+        
+        <!-- MAIN CANVAS FOR GLOBAL FLOATING GOLD & PEARL PARTICLES & ROSE PETALS -->
+        <canvas id="bg-particles-canvas" class="bg-particles-canvas"></canvas>
+
+        <!-- BACKGROUND FLORAL BOTANICAL SIDE VINES -->
+        <div class="bg-floral-vine left-vine floating-flower-sway" aria-hidden="true">
+            <svg width="140" height="600" viewBox="0 0 140 600" fill="none">
+                <path d="M-10,0 Q60,150 20,300 T50,600" stroke="url(#goldLeafGrad)" stroke-width="2" fill="none" opacity="0.35"/>
+                <g transform="translate(45, 120)"><circle cx="0" cy="0" r="14" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1"/><circle cx="0" cy="0" r="5" fill="#F7E79B"/></g>
+                <g transform="translate(25, 340)"><circle cx="0" cy="0" r="18" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1"/><circle cx="0" cy="0" r="7" fill="#F7E79B"/></g>
+                <g transform="translate(40, 500)"><circle cx="0" cy="0" r="15" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1"/><circle cx="0" cy="0" r="6" fill="#F7E79B"/></g>
+            </svg>
+        </div>
+
+        <div class="bg-floral-vine right-vine floating-flower-sway-reverse" aria-hidden="true">
+            <svg width="140" height="600" viewBox="0 0 140 600" fill="none">
+                <path d="M150,0 Q90,150 130,300 T100,600" stroke="url(#goldLeafGrad)" stroke-width="2" fill="none" opacity="0.35"/>
+                <g transform="translate(95, 120)"><circle cx="0" cy="0" r="14" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1"/><circle cx="0" cy="0" r="5" fill="#F7E79B"/></g>
+                <g transform="translate(115, 340)"><circle cx="0" cy="0" r="18" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1"/><circle cx="0" cy="0" r="7" fill="#F7E79B"/></g>
+                <g transform="translate(100, 500)"><circle cx="0" cy="0" r="15" fill="url(#whiteRoseGrad)" stroke="#D4AF37" stroke-width="1"/><circle cx="0" cy="0" r="6" fill="#F7E79B"/></g>
+            </svg>
+        </div>
+
+        <!-- HERO / HEADER SECTION -->
+        <section id="hero" class="hero-section scroll-reveal">
+            <!-- FLOATING SWAYING CRESCENT & STAR ORNAMENT -->
+            <div class="islamic-crescent-ornament floating-sway">
+                <svg width="95" height="95" viewBox="0 0 100 100" fill="none">
+                    <path d="M50 10C30 10 15 25 15 45C15 65 30 80 50 80C35 75 28 60 28 45C28 30 35 15 50 10Z" fill="url(#crescentGold)"/>
+                    <path d="M68 25L71 33L79 33L73 38L75 46L68 41L61 46L63 38L57 33L65 33L68 25Z" fill="url(#crescentGold)"/>
+                    <defs>
+                        <linearGradient id="crescentGold" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFE885"/>
+                            <stop offset="50%" stop-color="#D4AF37"/>
+                            <stop offset="100%" stop-color="#AA771C"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+
+            <!-- BISMILLAH CALLIGRAPHY WITH GOLD SHIMMER -->
+            <div class="bismillah-header gold-shimmer-text" lang="ar" dir="rtl">
+                بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
+            </div>
+            <p class="bismillah-subtext">Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux</p>
+            
+            <p class="hero-invitation-lead">Nous avons l'immense joie de vous inviter à célébrer notre mariage royal</p>
+            
+            <div class="royal-hero-crest" aria-hidden="true">
+                <svg width="80" height="50" viewBox="0 0 100 65" fill="none">
+                    <path d="M10,50 L25,20 L50,38 L75,20 L90,50 Z" fill="url(#goldLeafGrad)" stroke="#D4AF37" stroke-width="1.5"/>
+                    <circle cx="10" cy="50" r="4" fill="#FFFFFF" stroke="#D4AF37"/>
+                    <circle cx="25" cy="20" r="5" fill="#FFFFFF" stroke="#D4AF37"/>
+                    <circle cx="50" cy="12" r="7" fill="#F7E79B" stroke="#D4AF37"/>
+                    <circle cx="75" cy="20" r="5" fill="#FFFFFF" stroke="#D4AF37"/>
+                    <circle cx="90" cy="50" r="4" fill="#FFFFFF" stroke="#D4AF37"/>
+                    <rect x="10" y="50" width="80" height="8" rx="2" fill="url(#goldLeafGrad)" stroke="#D4AF37"/>
+                </svg>
+            </div>
+
+            <h1 class="hero-names">
+                <span class="groom">Fama Seck</span>
+                <span class="hero-ampersand">&amp;</span>
+                <span class="bride">Ousmane Mane</span>
+            </h1>
+
+            <!-- PHOTO OFFICIELLE DES MARIÉS AVEC ARCHE ISLAMIQUE (DIRECTEMENT SOUS LEURS NOMS) -->
+            <div class="hero-couple-container">
+                <div class="hero-couple-card glass-card luxury-card-glow scroll-reveal">
+                    <div class="islamic-arch-wrapper" onclick="openPhotoLightbox('images/photo mariage.png', 'Fama Seck & Ousmane Mane - Photo Officielle de Mariage')" tabindex="0" role="button" aria-label="Agrandir la photo officielle de Fama & Ousmane">
+                        <!-- CADRE ORNEMENTAL ARCHE ISLAMIQUE (MIHRAB) -->
+                        <svg class="islamic-arch-svg" viewBox="0 0 400 500" fill="none" preserveAspectRatio="none">
+                            <path d="M 15,485 L 15,170 Q 15,15 200,15 Q 385,15 385,170 L 385,485 Z" stroke="url(#archGoldGrad)" stroke-width="5" fill="none"/>
+                            <path d="M 26,485 L 26,175 Q 26,26 200,26 Q 374,26 374,175 L 374,485 Z" stroke="url(#archGoldGrad2)" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+                            <defs>
+                                <linearGradient id="archGoldGrad" x1="0" y1="0" x2="400" y2="500" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#FFE885"/>
+                                    <stop offset="50%" stop-color="#D4AF37"/>
+                                    <stop offset="100%" stop-color="#AA771C"/>
+                                </linearGradient>
+                                <linearGradient id="archGoldGrad2" x1="0" y1="0" x2="400" y2="500" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#FFFFFF"/>
+                                    <stop offset="100%" stop-color="#F7E79B"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+
+                        <div class="portrait-gold-corner top-left"></div>
+                        <div class="portrait-gold-corner top-right"></div>
+                        <div class="portrait-gold-corner bottom-left"></div>
+                        <div class="portrait-gold-corner bottom-right"></div>
+
+                        <img src="images/photo mariage.png" alt="Fama Seck & Ousmane Mane - Photo Officielle de Mariage" class="hero-couple-img" loading="lazy">
+
+                        <div class="portrait-overlay">
+                            <span class="zoom-icon">🔍</span>
+                            <span class="zoom-text">Voir la photo en grand format</span>
+                        </div>
+
+                        <div class="floating-islamic-stars" aria-hidden="true">
+                            <span class="star-sparkle star-1">✨</span>
+                            <span class="star-sparkle star-2">🌙</span>
+                            <span class="star-sparkle star-3">⭐</span>
+                        </div>
+                    </div>
+
+                    <!-- PETIT TEXTE ROMANTIQUE SOUS LA PHOTO -->
+                    <div class="hero-couple-caption">
+                        <p class="hero-romantic-quote">« Deux cœurs unis par l'amour, la foi et la bénédiction divine. Fama &amp; Ousmane célèbrent le début de leur plus belle aventure à deux. »</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-date-badge">
+                <span class="hero-date-text">Samedi 29 août 2026</span>
+                <span class="hero-divider">•</span>
+                <span class="hero-venue-text">MOSQUEE MAME CHEIKH AHMADOU DIOP, Kébémer</span>
+            </div>
+
+            <div class="section-floral-divider" aria-hidden="true">
+                <span class="flower-line"></span>
+                <span class="flower-center">🌸</span>
+                <span class="flower-line"></span>
+            </div>
+        </section>
+
+        <!-- SECTION: BENEDICTION / DUA -->
+        <section id="benediction" class="section benediction-section scroll-reveal">
+            <div class="section-container">
+                <div class="dua-card glass-card luxury-card-glow">
+                    <div class="dua-ornament-top">✨ 🌙 ✨</div>
+                    <p class="arabic-dua-text gold-shimmer-text" lang="ar" dir="rtl">بَارَكَ ٱللَّٰهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+                    <p class="dua-translation">« Qu'Allah vous bénisse, qu'Il verse Ses bénédictions sur vous et qu'Il vous unisse dans le bien »</p>
+                    <p class="dua-reference">— Invocation du Mariage (Sunnah)</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-floral-divider" aria-hidden="true">
+            <span class="flower-line"></span>
+            <span class="flower-center">❀</span>
+            <span class="flower-line"></span>
+        </div>
+
+        <!-- SECTION: LES MARIÉS (BÉNÉDICTION & PAROLES SACRÉES) -->
+        <section id="les-maries" class="section couple-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-title">L'Union Sacrée</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Une alliance guidée par la sérénité et l'amour en Allah</p>
+
+                <!-- BANNIÈRE CALLIGRAPHIE CORANIQUE ANIMÉE -->
+                <div class="quran-header-card glass-card luxury-card-glow scroll-reveal">
+                    <div class="quran-crescent-icon">✨ 🌙 ☪️ 🌙 ✨</div>
+                    <p class="quran-arabic-text gold-shimmer-text" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+                    <p class="quran-translation">« Et parmi Ses signes Il a créé de vous, pour vous, des épouses pour que vous viviez en tranquillité auprès d'elles et Il a mis entre vous de l'affection et de la bonté »</p>
+                    <p class="quran-reference">— Sourate Ar-Rum (30:21)</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-floral-divider" aria-hidden="true">
+            <span class="flower-line"></span>
+            <span class="flower-center">❀</span>
+            <span class="flower-line"></span>
+        </div>
+
+        <!-- SECTION 2: LE GRAND JOUR -->
+        <section id="grand-jour" class="section grand-jour-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-title">Le grand jour</h2>
+                <div class="title-underline"></div>
+
+                <div class="grand-jour-grid">
+                    <div class="info-card glass-card luxury-card-glow">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </div>
+                        <h3>Date</h3>
+                        <p class="info-primary" id="display-date">29 Aout 2026</p>
+                        <p class="info-secondary">Samedi après-midi</p>
+                    </div>
+
+                    <div class="info-card glass-card luxury-card-glow">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Heure</h3>
+                        <p class="info-primary" id="display-ceremony-time">16:00</p>
+                        <p class="info-secondary">Accueil des invités à 15:30</p>
+                    </div>
+
+                    <div class="info-card glass-card luxury-card-glow">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3>Lieu</h3>
+                        <p class="info-primary" id="display-location">MOSQUEE MAME CHEIKH AHMADOU DIOP</p>
+                        <p class="info-secondary" id="display-address">kebemer quartier medina</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: COMPTE À REBOURS -->
+        <section id="compte-a-rebours" class="section countdown-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-title">Le compte à rebours commence...</h2>
+                <div class="title-underline"></div>
+
+                <div id="countdown-container" class="countdown-grid">
+                    <div class="countdown-card glass-card">
+                        <span id="count-days" class="count-number">00</span>
+                        <span class="count-label">JOURS</span>
+                    </div>
+                    <div class="countdown-card glass-card">
+                        <span id="count-hours" class="count-number">00</span>
+                        <span class="count-label">HEURES</span>
+                    </div>
+                    <div class="countdown-card glass-card">
+                        <span id="count-minutes" class="count-number">00</span>
+                        <span class="count-label">MINUTES</span>
+                    </div>
+                    <div class="countdown-card glass-card">
+                        <span id="count-seconds" class="count-number">00</span>
+                        <span class="count-label">SECONDES</span>
+                    </div>
+                </div>
+                <div id="countdown-finished-msg" class="countdown-finished hidden">
+                    <h3>Le grand jour est arrivé ❤️</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: LES SYMBOLES DE NOTRE UNION (BAGUE & PETIT COLA) -->
+        <section id="symboles" class="section symbols-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-title">Les Symboles de Notre Union</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Découvrez les emblèmes traditionnels qui scellent notre alliance</p>
+
+                <div class="symbols-grid">
+                    <!-- SYMBOL 1: LA BAGUE -->
+                    <div class="symbol-card glass-card scroll-reveal">
+                        <div class="symbol-img-frame">
+                            <img src="images/bague.jpg" alt="La Bague de Mariage" class="symbol-img" loading="lazy">
+                        </div>
+                        <h3 class="symbol-title">La Bague de Mariage</h3>
+                        <p class="symbol-subtitle">L'Alliance Éternelle</p>
+                        <p class="symbol-description">
+                            Symbole d'engagement sacré et d'amour pur, la bague scelle la promesse d'une vie partagée dans le respect, l'harmonie et la sérénité devant Allah.
+                        </p>
+                    </div>
+
+                    <!-- SYMBOL 2: LE PETIT COLA -->
+                    <div class="symbol-card glass-card scroll-reveal">
+                        <div class="symbol-img-frame">
+                            <img src="images/petit_cola.jpg" alt="Le Petit Cola" class="symbol-img" loading="lazy">
+                        </div>
+                        <h3 class="symbol-title">Le Petit Cola</h3>
+                        <p class="symbol-subtitle">Noix de Cola • Symbole d'Alliance &amp; de Respect</p>
+                        <p class="symbol-description">
+                            Le petit cola symbolise l’union, le respect et l’entente entre les deux familles. Il accompagne les vœux de bénédiction, de bonheur et de prospérité adressés aux futurs mariés.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: NOTRE HISTOIRE -->
+        <section id="notre-histoire" class="section history-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-title">Notre histoire</h2>
+                <div class="title-underline"></div>
+
+                <div class="timeline">
+                    <!-- TIMELINE ITEM 1 -->
+                    <div class="timeline-item timeline-left scroll-reveal">
+                        <div class="timeline-badge">
+                            <span>01</span>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <h3>La rencontre</h3>
+                            <p class="timeline-date">Le premier regard</p>
+                            <p>Tout a commencé par une rencontre inattendue, un sourire échangé qui a instantanément illuminé nos deux mondes et scellé notre complicité.</p>
+                        </div>
+                    </div>
+
+                    <!-- TIMELINE ITEM 2 -->
+                    <div class="timeline-item timeline-right scroll-reveal">
+                        <div class="timeline-badge">
+                            <span>02</span>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <h3>Le chemin parcouru</h3>
+                            <p class="timeline-date">Les années d'amour</p>
+                            <p>Au fil des années, notre histoire s'est construite pas à pas, tissée de voyages, de fous rires et de projets partagés qui ont fortifié notre amour.</p>
+                        </div>
+                    </div>
+
+                    <!-- TIMELINE ITEM 3 -->
+                    <div class="timeline-item timeline-left scroll-reveal">
+                        <div class="timeline-badge">
+                            <span>03</span>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <h3>Le grand jour</h3>
+                            <p class="timeline-date">Pour l'éternité</p>
+                            <p>Et aujourd'hui, entourés de ceux que nous aimons, nous sommes prêts à écrire un nouveau chapitre et à nous dire oui pour la vie.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: LE PROGRAMME -->
+        <section id="programme" class="section program-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-title">Le programme</h2>
+                <div class="title-underline"></div>
+
+                <div class="program-grid">
+                    <!-- CEREMONIE -->
+                    <div class="program-card glass-card scroll-reveal">
+                        <div class="program-time-badge">
+                            <span id="prog-time-ceremony">16:00</span>
+                        </div>
+                        <h3>CÉRÉMONIE (NIKAH)</h3>
+                        <p class="program-desc">Célébration religieuse et échange des vœux sacrés en présence des familles.</p>
+                        <p class="program-location" id="prog-loc-ceremony">Mosquee MAME CHEIKH AHMADOU DIOP</p>
+                    </div>
+
+                    <!-- RECEPTION -->
+                    <div class="program-card glass-card scroll-reveal">
+                        <div class="program-time-badge">
+                            <span id="prog-time-reception">18:30</span>
+                        </div>
+                        <h3>RÉCEPTION</h3>
+                        <p class="program-desc">Cocktail raffiné et rafraîchissements au coucher du soleil dans les jardins.</p>
+                        <p class="program-location" id="prog-loc-reception">KEUR SERIGNE MOUSTAPHA DIOP</p>
+                    </div>
+
+                    <!-- DINER -->
+                    <div class="program-card glass-card scroll-reveal">
+                        <div class="program-time-badge">
+                            <span id="prog-time-dinner">20:00</span>
+                        </div>
+                        <h3>DÎNER</h3>
+                        <p class="program-desc">Dîner gastronomique banquet et toasts avec nos familles et amis très chers.</p>
+                        <p class="program-location" id="prog-loc-dinner">KEUR SERIGNE MOUSTAPHA DIOP</p>
+                    </div>
+
+                    <!-- SOIREE -->
+                    <div class="program-card glass-card scroll-reveal">
+                        <div class="program-time-badge">
+                            <span id="prog-time-party">23:00</span>
+                        </div>
+                        <h3>SOIRÉE</h3>
+                        <p class="program-desc">Célébration festive et partage de bons moments jusqu'au bout de la nuit.</p>
+                        <p class="program-location" id="prog-loc-party">KEUR SERIGNE MOUSTAPHA DIOP</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: LE LIEU -->
+        <section id="lieu" class="section venue-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-title">Rendez-vous au lieu de notre bonheur</h2>
+                <div class="title-underline"></div>
+
+                <div class="venue-card glass-card">
+                    <div class="venue-info">
+                        <h3 id="venue-title-name">MOSQUEE MAME CHEIKH AHMADOU DIOP</h3>
+                        <p class="venue-address" id="venue-full-address">Kebemer, Quartier Medina</p>
+                        <p class="venue-description">une mosquee historique et spirituelle.</p>
+                        
+                        <a id="venue-maps-btn" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer" class="gold-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                                <circle cx="12" cy="9" r="2.5"/>
+                            </svg>
+                            <span>Voir sur la carte</span>
+                        </a>
+                    </div>
+
+                    <!-- ARTISTIC STYLED MAP REPRESENTATION CARD -->
+                    <div class="venue-map-visual">
+                        <div class="map-frame">
+                            <div class="map-bg-pattern"></div>
+                            <div class="map-pin-pulse">
+                                <div class="pin-ring"></div>
+                                <div class="pin-icon">📍</div>
+                            </div>
+                            <div class="map-card-overlay">
+                                <span>MOSQUEE MAME CHEIKH AHMADOU DIOP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: FINAL SCREEN -->
+        <footer id="final-screen" class="final-screen-section scroll-reveal">
+            <div class="final-screen-container">
+                <div class="final-ornament">🌙 ✨ 🕊️</div>
+                <h2 class="final-heading">Merci de célébrer ce moment avec nous</h2>
+                
+                <p class="final-couple-names">
+                    <span class="groom">Fama Seck</span> &amp; <span class="bride">Ousmane Mane</span>
+                </p>
+                
+                <p class="final-date" id="final-display-date">29 Aout 2026</p>
+                <p class="final-love-phrase">Avec tout notre amour et sous la bénédiction divine.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- PHOTO LIGHTBOX MODAL -->
+    <div id="photo-lightbox" class="photo-lightbox hidden" role="dialog" aria-modal="true" aria-label="Visualiseur de photo grand format">
+        <div class="lightbox-overlay" onclick="closePhotoLightbox()"></div>
+        <div class="lightbox-dialog glass-card">
+            <button class="lightbox-close-btn" onclick="closePhotoLightbox()" aria-label="Fermer la vue grand format">&times;</button>
+            <div class="lightbox-image-wrapper">
+                <img id="lightbox-img" src="" alt="" class="lightbox-img">
+            </div>
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- JavaScript Application -->
+    <script src="script.js"></script>
+</body>
+</html>
